@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Impresión Digital Pro | Soluciones en Buenos Aires</title>
+    <!-- SEO & Google Ads Meta Tags -->
+    <meta name="description" content="Expertos en impresión digital en Buenos Aires. Diferencias entre Inkjet y Láser, gran formato y offset. Calidad garantizada en toda Argentina.">
+    <meta name="keywords" content="impresión digital buenos aires, imprenta digital argentina, cartelería gran formato, folletos urgentes, gigantografías">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&family=Montserrat:wght@800&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary: #007bff;
+            --secondary: #28a745;
+            --dark: #333;
+            --light: #f4f4f4;
+            --accent: #ffc107;
+        }
+
+        * { margin: 0; padding: 0; box-rule: border-box; }
+        body { font-family: 'Roboto', sans-serif; line-height: 1.6; color: var(--dark); overflow-x: hidden; }
+
+        /* Background Image Hero */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('https://images.unsplash.com/photo-1562654501-a0ccc0fc3fb1?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 0 20px;
+        }
+
+        nav {
+            position: fixed;
+            top: 0; width: 100%;
+            background: rgba(255,255,255,0.95);
+            padding: 15px 0;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        nav a { text-decoration: none; color: var(--dark); font-weight: bold; font-size: 0.9rem; transition: 0.3s; }
+        nav a:hover { color: var(--primary); }
+
+        .container { max-width: 1100px; margin: auto; padding: 60px 20px; }
+        h2 { font-family: 'Montserrat', sans-serif; font-size: 2.5rem; margin-bottom: 30px; text-align: center; color: var(--primary); }
+
+        /* Secciones */
+        section { padding: 40px 0; border-bottom: 1px solid #ddd; }
+        
+        /* Diferencias de Impresión */
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+        .card { background: white; padding: 25px; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+        .card h3 { color: var(--secondary); margin-bottom: 15px; }
+
+        /* Termómetro de Encuesta */
+        .thermometer-container {
+            background: #eee;
+            border-radius: 20px;
+            height: 30px;
+            width: 100%;
+            margin: 20px 0;
+            position: relative;
+        }
+        .thermometer-fill {
+            background: linear-gradient(to right, #ff416c, #ff4b2b);
+            height: 100%;
+            border-radius: 20px;
+            width: 95%; /* 95% satisfacción */
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            padding-right: 10px;
+            color: white;
+            font-weight: bold;
+        }
+
+        /* Nube de Ideas */
+        .word-cloud {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            padding: 20px;
+        }
+        .word { padding: 10px 20px; border-radius: 50px; background: var(--light); transition: 0.3s; cursor: default; }
+        .word:nth-child(2n) { font-size: 1.5rem; color: var(--primary); font-weight: bold; }
+        .word:nth-child(3n) { font-size: 1.2rem; color: var(--secondary); }
+        .word:hover { transform: scale(1.1); background: var(--accent); }
+
+        /* Mapa Conceptual */
+        .concept-map {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+        }
+        .node {
+            border: 2px solid var(--primary);
+            padding: 15px;
+            border-radius: 10px;
+            background: white;
+            text-align: center;
+            min-width: 150px;
+        }
+        .line { width: 2px; height: 30px; background: var(--primary); }
+
+        /* Comentarios */
+        .testimonial { font-style: italic; background: #f9f9f9; padding: 20px; border-left: 5px solid var(--secondary); margin-bottom: 20px; }
+
+        /* Ads Info (Hiden or Footer) */
+        .ads-specs { background: #222; color: #aaa; padding: 40px; font-size: 0.8rem; }
+        .ads-specs h4 { color: white; margin-bottom: 10px; }
+
+        .btn {
+            background: var(--primary);
+            color: white;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            margin-top: 20px;
+            display: inline-block;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            nav { flex-wrap: wrap; }
+            h2 { font-size: 1.8rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#diferencias">Diferencias</a>
+        <a href="#personas">Personas</a>
+        <a href="#quienes">Quiénes Somos</a>
+        <a href="#historia">Historia</a>
+        <a href="#mapa">Productos</a>
+        <a href="#ubicacion">Ubícanos</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+    <header class="hero" id="inicio">
+        <h1>IMPRESIÓN DIGITAL DE ALTA GAMA</h1>
+        <p>Líderes en Buenos Aires con envíos a toda Argentina</p>
+        <a href="#contacto" class="btn">Solicitar Presupuesto Ya</a>
+    </header>
+
+    <div class="container">
+        
+        <!-- Sección: Diferencias -->
+        <section id="diferencias">
+            <h2>Diferencias que Marcan Calidad</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Inyección de Tinta (Inkjet)</h3>
+                    <p>Ideal para reproducciones artísticas y fotografías. Utiliza microgotas de tinta líquida para lograr degradados perfectos y una fidelidad de color inigualable.</p>
+                </div>
+                <div class="card">
+                    <h3>Láser / Tóner Seco</h3>
+                    <p>La mejor opción para documentos corporativos, folletos y tarjetas de presentación de alta velocidad. Nitidez extrema en textos y secado instantáneo.</p>
+                </div>
+                <div class="card">
+                    <h3>Gran Formato (Plotter)</h3>
+                    <p>Especial para gigantografías, banners y vinilos en Buenos Aires. Resistente a la intemperie con tintas UV y látex de última generación.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección: Quiénes Somos & Historia -->
+        <section id="quienes">
+            <h2>Nuestra Esencia</h2>
+            <p><strong>¿Quiénes somos?</strong> Somos una empresa familiar con base en CABA, apasionada por la tecnología gráfica. Nos dedicamos a transformar ideas en impresiones tangibles con la precisión que exige el mercado actual.</p>
+            <br>
+            <p id="historia"><strong>Nuestra Historia:</strong> Nacimos hace 15 años en un pequeño local de Almagro. Hoy, contamos con una planta industrial equipada con la mejor tecnología de Argentina, sirviendo a miles de clientes desde Ushuaia hasta La Quiaca, concentrando nuestra mayor logística en el Gran Buenos Aires.</p>
+        </section>
+
+        <!-- Sección: Objetivos -->
+        <section id="objetivos">
+            <h2>Nuestros Objetivos</h2>
+            <ul>
+                <li>Brindar tiempos de entrega récord en Buenos Aires (24hs).</li>
+                <li>Reducir el impacto ambiental mediante tintas ecológicas.</li>
+                <li>Liderar la innovación en impresión bajo demanda para PyMEs.</li>
+            </ul>
+        </section>
+
+        <!-- Mapa Conceptual de Productos -->
+        <section id="mapa">
+            <h2>Mapa Conceptual de Productos</h2>
+            <div class="concept-map">
+                <div class="node"><strong>SOLUCIONES GRÁFICAS</strong></div>
+                <div class="line"></div>
+                <div style="display:flex; gap:20px;">
+                    <div class="node">Marketing: <br>Flyers, Folletos</div>
+                    <div class="node">Corporativo: <br>Tarjetas, Carpetas</div>
+                    <div class="node">Gran Formato: <br>Lonas, Vinilos</div>
+                </div>
+                <div class="line"></div>
+                <div class="node">Acabados: Laminados, UV, Troquelado</div>
+            </div>
+        </section>
+
+        <!-- Nube de Ideas -->
+        <section>
+            <h2>Nube de Ideas</h2>
+            <div class="word-cloud">
+                <span class="word">Calidad</span>
+                <span class="word">Rapidez</span>
+                <span class="word">Buenos Aires</span>
+                <span class="word">Creatividad</span>
+                <span class="word">Puntualidad</span>
+                <span class="word">Tecnología Láser</span>
+                <span class="word">Diseño</span>
+                <span class="word">Argentina</span>
+                <span class="word">Offset Digital</span>
+            </div>
+        </section>
+
+        <!-- Termómetro y Encuesta -->
+        <section>
+            <h2>Satisfacción de Nuestros Clientes</h2>
+            <p>Resultado de nuestra última auditoría de servicio en Buenos Aires:</p>
+            <div class="thermometer-container">
+                <div class="thermometer-fill">95% de Clientes Felices</div>
+            </div>
+            <div class="grid">
+                <div class="testimonial">
+                    <p>"La mejor imprenta de CABA. Los folletos llegaron en el día y la calidad del color es perfecta."</p>
+                    <small>- Juan Pérez, Marketing S.A.</small>
+                </div>
+                <div class="testimonial">
+                    <p>"Increíble atención. El plotter para mi local en Palermo quedó impecable."</p>
+                    <small>- María García, Diseñadora</small>
+                </div>
+            </div>
+        </section>
+
+        <!-- Personas / Equipo -->
+        <section id="personas">
+            <h2>El Equipo Detrás del Éxito</h2>
+            <div class="grid">
+                <div style="text-align:center">
+                    <strong>Ing. Ricardo Gómez</strong><br>Director de Producción
+                </div>
+                <div style="text-align:center">
+                    <strong>Lucía Fernández</strong><br>Especialista en Colorimetría
+                </div>
+                <div style="text-align:center">
+                    <strong>Carlos Paz</strong><br>Logística y Distribución
+                </div>
+            </div>
+        </section>
+
+        <!-- Ubicación y Contacto -->
+        <section id="ubicacion">
+            <h2>Ubícanos</h2>
+            <p>Estamos en el corazón de Buenos Aires: <strong>Av. Corrientes 1234, CABA.</strong></p>
+            <p>Atendemos pedidos de toda la Provincia de Buenos Aires y resto del país con logística integrada.</p>
+        </section>
+
+        <section id="contacto">
+            <h2>Contacto Directo</h2>
+            <form style="display: flex; flex-direction: column; gap: 10px; max-width: 500px; margin: auto;">
+                <input type="text" placeholder="Nombre completo" style="padding: 10px;">
+                <input type="email" placeholder="Correo electrónico" style="padding: 10px;">
+                <textarea placeholder="¿Qué necesitas imprimir?" rows="4" style="padding: 10px;"></textarea>
+                <button type="button" class="btn" style="border:none; cursor:pointer;">Enviar Consulta</button>
+            </form>
+        </section>
+
+    </div>
+
+    <!-- Especificaciones Técnicas para la Campaña (Oculto o Informativo) -->
+    <footer class="ads-specs">
+        <div class="container">
+            <h4>Guía de Optimización para Google Ads (Uso Interno)</h4>
+            <p><strong>Grupo de Anuncios 1:</strong> Impresión Digital Buenos Aires - Enfoque en velocidad y cercanía.</p>
+            <p><strong>Grupo de Anuncios 2:</strong> Precios y Presupuestos - Enfoque en competitividad económica.</p>
+            <p><strong>Palabras Clave:</strong> imprenta digital buenos aires, impresion digital laser, gran formato argentina, tarjetas de presentacion caba, gigantografias precios.</p>
+            <p><strong>Descripción Extensa:</strong> Nuestra planta en Buenos Aires utiliza tecnología de punta para ofrecer servicios de impresión digital láser e inkjet con entrega en 24 horas. Especialistas en gran formato, folletería y papelería comercial con envíos a toda Argentina. Solicite presupuesto hoy y obtenga calidad profesional garantizada.</p>
+            <hr style="margin:20px 0; border:0; border-top:1px solid #444;">
+            <p>© 2024 Impresión Digital Pro Buenos Aires - Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
